@@ -1,6 +1,6 @@
 # Heyyyy: screens
 
-49 screens in capture order. Back to the [report](report.md), or see them by [flow](flows.md).
+49 screens in capture order. The written report is on [mobilebliss.io](https://www.mobilebliss.io/report/heyyyy), or see them by [flow](flows.md).
 
 <a id="s0001"></a>
 

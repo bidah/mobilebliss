@@ -1,15 +1,25 @@
-# MobileBliss reports
+# MobileBliss: app screens and flows
 
-Each folder in `reports/` takes one mobile app apart. Start with `report.md`.
+The screens and flow recordings behind each [MobileBliss](https://www.mobilebliss.io) report, one folder per app.
 
-| Report | App | Date |
-| --- | --- | --- |
-| [Romance stories where he texts back](reports/heyyyy/report.md) | Heyyyy | 2026-12-08 |
+| App | Screens | Flows | Full report |
+| --- | --- | --- | --- |
+| Heyyyy | [49 screens](reports/heyyyy/screens.md) | [23 flows](reports/heyyyy/flows.md) | [Romance stories where he texts back](https://www.mobilebliss.io/report/heyyyy) |
 
-## What's in a report
+## Read the full report
 
-- `report.md`: the written report, including why now, ads, audience, retention loop, revenue, keywords, reviews, how to win and risks
+The written reports aren't in this repo. They cover why now, ads, audience, retention, revenue, keywords, reviews and how to win, and they're free with a MobileBliss account:
+
+- **On the website:** [mobilebliss.io](https://www.mobilebliss.io)
+- **In your AI agent, over MCP:** add `https://mcp.mobilebliss.io/mcp` and sign in with the same free account. In Claude Code:
+
+  ```sh
+  claude mcp add --transport http --scope user mobilebliss https://mcp.mobilebliss.io/mcp
+  ```
+
+## What's in each folder
+
 - `screens.md`: every screen with its notes, UI patterns and elements; images in `screens/`
 - `flows.md`: every flow with its screens in order; recordings in `flows/`
 
-Screens and flows have stable ids (`s0024`, `matches--going-on-a-date`) that the three files use to point at each other.
+Screens and flows have stable ids (`s0024`, `matches--going-on-a-date`) that the two files use to point at each other.

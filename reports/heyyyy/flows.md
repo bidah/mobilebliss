@@ -1,6 +1,6 @@
 # Heyyyy: flows
 
-23 flows, 22 with a recording. Each lists its screens in order. Back to the [report](report.md).
+23 flows, 22 with a recording. Each lists its screens in order. The written report is on [mobilebliss.io](https://www.mobilebliss.io/report/heyyyy).
 
 - [Onboarding](#onboarding)
 - [Swipe](#swipe)

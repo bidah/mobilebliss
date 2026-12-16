@@ -1,0 +1,3 @@
+# The written reports are on mobilebliss.io and its MCP server; this repo holds only screens and flows.
+reports/*/report.md
+.DS_Store
