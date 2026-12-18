@@ -4,6 +4,7 @@ The screens and flow recordings behind each [MobileBliss](https://www.mobileblis
 
 | App | Screens | Flows | Full report |
 | --- | --- | --- | --- |
+| Frenzy | [103 screens](reports/frenzy/screens.md) | [24 flows](reports/frenzy/flows.md) | [A friends-only social app you must invite into](https://www.mobilebliss.io/report/frenzy) |
 | Heyyyy | [49 screens](reports/heyyyy/screens.md) | [23 flows](reports/heyyyy/flows.md) | [Romance stories where he texts back](https://www.mobilebliss.io/report/heyyyy) |
 
 ## Read the full report
